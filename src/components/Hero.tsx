@@ -28,34 +28,35 @@ export default function Hero() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8 }}
+                        className="flex flex-col items-center md:items-start"
                     >
-                        <h2 className="text-purple-400 font-mono text-lg mb-4 tracking-widest">
+                        <h2 className="text-purple-400 font-mono text-lg mb-4 text-center md:text-left tracking-widest">
                             Hello, I'm
                         </h2>
-                        <h1 className="text-5xl md:text-7xl font-extrabold mb-6 text-white leading-tight">
+                        <h1 className="text-5xl md:text-7xl font-extrabold mb-6 text-white leading-tight text-center md:text-left">
                             Dhruvi <br />
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-blue-500">
                                 Bhensdadia
                             </span>
                         </h1>
 
-                        <div className="h-12 mb-8">
+                        <div className="h-12 mb-8 flex justify-center md:justify-start">
                             <motion.p
                                 key={titleIndex}
                                 initial={{ opacity: 0, y: 10 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 exit={{ opacity: 0, y: -10 }}
-                                className="text-2xl md:text-3xl text-gray-300 font-light"
+                                className="text-2xl md:text-3xl text-gray-300 font-light text-center md:text-left"
                             >
                                 {titles[titleIndex]}
                             </motion.p>
                         </div>
 
-                        <p className="text-gray-400 mb-10 max-w-lg text-lg leading-relaxed">
+                        <p className="text-gray-400 mb-10 max-w-lg text-lg leading-relaxed text-center md:text-left mx-auto md:mx-0">
                             Enthusiastic and dedicated AI & Data Science Engineer seamlessly bridging Data logic and Full Stack innovation to build the intelligence of tomorrow.
                         </p>
 
-                        <div className="flex flex-col sm:flex-row gap-6">
+                        <div className="flex flex-col sm:flex-row gap-6 justify-center md:justify-start items-center">
                             <a href="#contact" className="group relative px-8 py-4 bg-purple-600 hover:bg-purple-700 text-white rounded-full font-semibold flex items-center justify-center gap-2 transition-all shadow-[0_0_20px_rgba(139,92,246,0.3)] hover:shadow-[0_0_30px_rgba(139,92,246,0.5)] overflow-hidden">
                                 <span className="relative z-10">Hire Me</span>
                                 <ChevronRight className="w-5 h-5 relative z-10 group-hover:translate-x-1 transition-transform" />

@@ -59,5 +59,5 @@ export default function ParticlesBackground() {
         return () => window.removeEventListener("resize", handleResize);
     }, []);
 
-    return <canvas ref={canvasRef} className="fixed inset-0 w-full h-full pointer-events-none z-0" style={{ background: 'radial-gradient(circle at center, #0a0a0a 0%, #000 100%)' }} />;
+    return <canvas ref={canvasRef} className="fixed inset-0 w-full h-full pointer-events-none z-[-1]" style={{ background: 'radial-gradient(circle at center, #0a0a0a 0%, #000 100%)' }} />;
 }

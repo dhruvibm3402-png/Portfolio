@@ -151,5 +151,19 @@ export const projects: Project[] = [
             "Customer Relationship Management"
         ],
         technologies: ["React.js", "Node.js", "PostgreSQL"],
+    },
+    {
+        id: 11,
+        title: "APEX GYM - Train Beyond Limits",
+        description: "An ultra-premium fitness club platform with elite training programs and dynamic modern UI.",
+        features: [
+            "Elite Training Programs",
+            "World-Class Features",
+            "Modern UI/UX",
+            "Responsive Design"
+        ],
+        technologies: ["Next.js", "React", "Tailwind CSS"],
+        liveUrl: "https://gym-y15w.vercel.app/",
+        imageUrl: "/images/apex-gym.png",
     }
 ];

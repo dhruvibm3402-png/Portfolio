@@ -17,7 +17,7 @@ export default function About() {
     const languages = ["English", "Hindi", "Gujarati"];
 
     return (
-        <section id="about" className="py-24 relative overflow-hidden" ref={ref}>
+        <section id="about" className="py-16 md:py-24 relative overflow-hidden" ref={ref}>
             <div className="container mx-auto px-6 max-w-7xl">
                 <motion.div style={{ y, opacity }} className="text-center mb-16">
                     <h2 className="text-4xl md:text-5xl font-bold mb-4">
@@ -36,11 +36,11 @@ export default function About() {
                             <GraduationCap className="w-6 h-6" /> Education
                         </h3>
 
-                        <div className="space-y-8 relative before:absolute before:inset-0 before:ml-2 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-purple-500 before:to-blue-500">
+                        <div className="space-y-8 relative before:absolute before:inset-0 before:left-2.5 before:-translate-x-px md:before:left-1/2 md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-purple-500 before:to-blue-500">
 
                             <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                                <div className="flex items-center justify-center w-5 h-5 rounded-full border-4 border-black bg-purple-500 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 absolute left-0 md:left-1/2 -translate-x-1/2"></div>
-                                <div className="w-[calc(100%-2.5rem)] md:w-[calc(50%-2.5rem)] ml-[2.5rem] md:ml-0 p-4 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition-colors">
+                                <div className="flex items-center justify-center w-5 h-5 rounded-full border-4 border-black bg-purple-500 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 absolute left-2.5 md:left-1/2 -translate-x-1/2 z-10"></div>
+                                <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2.5rem)] ml-[3rem] md:ml-0 p-4 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition-colors">
                                     <div className="text-purple-400 font-bold text-sm mb-1">2023 - 2026</div>
                                     <h4 className="text-lg font-bold text-white">Bachelor of Engineering</h4>
                                     <div className="text-sm text-gray-400 mb-2">Artificial Intelligence & Data Science</div>
@@ -50,8 +50,8 @@ export default function About() {
                             </div>
 
                             <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                                <div className="flex items-center justify-center w-5 h-5 rounded-full border-4 border-black bg-blue-500 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 absolute left-0 md:left-1/2 -translate-x-1/2"></div>
-                                <div className="w-[calc(100%-2.5rem)] md:w-[calc(50%-2.5rem)] ml-[2.5rem] md:ml-0 p-4 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition-colors">
+                                <div className="flex items-center justify-center w-5 h-5 rounded-full border-4 border-black bg-blue-500 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 absolute left-2.5 md:left-1/2 -translate-x-1/2 z-10"></div>
+                                <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2.5rem)] ml-[3rem] md:ml-0 p-4 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition-colors">
                                     <div className="text-blue-400 font-bold text-sm mb-1">2020 - 2023</div>
                                     <h4 className="text-lg font-bold text-white">Diploma Engineering</h4>
                                     <div className="text-sm text-gray-400 mb-2">Computer Engineering</div>

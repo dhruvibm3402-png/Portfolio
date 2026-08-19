@@ -4,7 +4,7 @@ import { skillsCategories } from "@/data/skills";
 
 export default function Skills() {
     return (
-        <section id="skills" className="py-24 relative">
+        <section id="skills" className="py-16 md:py-24 relative">
             <div className="container mx-auto px-6 max-w-7xl">
                 <div className="text-center mb-16">
                     <h2 className="text-4xl md:text-5xl font-bold mb-4">

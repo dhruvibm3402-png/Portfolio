@@ -5,7 +5,7 @@ import { Zap } from "lucide-react";
 
 export default function Services() {
     return (
-        <section id="services" className="py-24 relative overflow-hidden">
+        <section id="services" className="py-16 md:py-24 relative overflow-hidden">
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-purple-600/10 rounded-full blur-[120px] -z-10" />
 
             <div className="container mx-auto px-6 max-w-7xl">

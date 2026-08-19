@@ -25,7 +25,7 @@ export default function RootLayout({
         <CustomCursor />
         <ParticlesBackground />
         <Navbar />
-        <main className="relative z-10">{children}</main>
+        <main>{children}</main>
         <Footer />
       </body>
     </html>

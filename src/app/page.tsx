@@ -15,24 +15,20 @@ const Loader = () => (
     initial={{ opacity: 1 }}
     exit={{ opacity: 0 }}
     transition={{ duration: 0.5 }}
-    className="fixed inset-0 z-[100] bg-black flex items-center justify-center flex-col gap-6"
+    className="fixed inset-0 z-[100] bg-black flex items-center justify-center"
   >
-    <motion.div
-      animate={{ scale: [1, 1.2, 1], rotate: [0, 360, 0] }}
-      transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-      className="relative"
+    <motion.h1
+      initial={{ opacity: 0, scale: 0.9 }}
+      animate={{ opacity: 1, scale: 1 }}
+      className="text-white text-4xl md:text-6xl font-extrabold tracking-widest relative"
     >
-      <BrainCircuit className="w-20 h-20 text-purple-500" />
-      <div className="absolute inset-0 w-20 h-20 bg-purple-500/20 rounded-full blur-xl animate-pulse"></div>
-    </motion.div>
-    <div className="text-white font-mono tracking-widest text-sm relative overflow-hidden">
-      INITIALIZING AI PROTOCOLS...
+      Dhruvi Bhensdadia
       <motion.div
-        className="absolute inset-0 bg-gradient-to-r from-transparent via-purple-500/50 to-transparent"
+        className="absolute inset-0 bg-gradient-to-r from-transparent via-purple-500/30 to-transparent"
         animate={{ x: ["-100%", "100%"] }}
         transition={{ duration: 1.5, repeat: Infinity, ease: "linear" }}
       />
-    </div>
+    </motion.h1>
   </motion.div>
 );
 
