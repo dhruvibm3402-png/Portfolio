@@ -15,7 +15,7 @@ export const timelineData: ExperienceItem[] = [
         type: "work",
         title: "FullStack Developer",
         organization: "PRNexGen",
-        duration: "Present",
+        duration: "2 Months",
         details: [
             "Developing advanced full-stack web applications",
             "Integrating backend with modern frontend systems",

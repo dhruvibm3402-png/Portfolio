@@ -18,44 +18,44 @@ export default function About() {
 
     return (
         <section id="about" className="py-16 md:py-24 relative overflow-hidden" ref={ref}>
-            <div className="container mx-auto px-6 max-w-7xl">
-                <motion.div style={{ y, opacity }} className="text-center mb-16">
-                    <h2 className="text-4xl md:text-5xl font-bold mb-4">
+            <div className="container mx-auto px-4 sm:px-6 max-w-7xl">
+                <motion.div style={{ y, opacity }} className="text-center mb-12 md:mb-16">
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
                         About <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-blue-500">Me</span>
                     </h2>
                     <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto rounded-full"></div>
                 </motion.div>
 
-                <div className="grid md:grid-cols-2 gap-12">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
                     {/* Education Timeline */}
-                    <div className="glass-panel p-8 relative">
+                    <div className="glass-panel p-6 sm:p-8 relative">
                         <div className="absolute top-0 right-0 p-4 opacity-10">
-                            <GraduationCap className="w-24 h-24" />
+                            <GraduationCap className="w-16 h-16 sm:w-24 sm:h-24" />
                         </div>
-                        <h3 className="text-2xl font-bold mb-8 flex items-center gap-3 text-purple-400">
-                            <GraduationCap className="w-6 h-6" /> Education
+                        <h3 className="text-xl sm:text-2xl font-bold mb-6 sm:mb-8 flex items-center gap-3 text-purple-400">
+                            <GraduationCap className="w-5 h-5 sm:w-6 sm:h-6" /> Education
                         </h3>
 
-                        <div className="space-y-8 relative before:absolute before:inset-0 before:left-2.5 before:-translate-x-px md:before:left-1/2 md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-purple-500 before:to-blue-500">
+                        <div className="space-y-6 sm:space-y-8 relative before:absolute before:inset-0 before:left-2.5 before:-translate-x-px before:h-full before:w-0.5 before:bg-gradient-to-b before:from-purple-500 before:to-blue-500">
 
-                            <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                                <div className="flex items-center justify-center w-5 h-5 rounded-full border-4 border-black bg-purple-500 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 absolute left-2.5 md:left-1/2 -translate-x-1/2 z-10"></div>
-                                <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2.5rem)] ml-[3rem] md:ml-0 p-4 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition-colors">
+                            <div className="relative flex items-start group is-active pl-10">
+                                <div className="flex items-center justify-center w-5 h-5 rounded-full border-4 border-black bg-purple-500 shadow shrink-0 absolute left-2.5 top-4 -translate-x-1/2 z-10"></div>
+                                <div className="w-full p-4 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition-colors">
                                     <div className="text-purple-400 font-bold text-sm mb-1">2023 - 2026</div>
-                                    <h4 className="text-lg font-bold text-white">Bachelor of Engineering</h4>
+                                    <h4 className="text-base sm:text-lg font-bold text-white">Bachelor of Engineering</h4>
                                     <div className="text-sm text-gray-400 mb-2">Artificial Intelligence & Data Science</div>
-                                    <div className="text-sm text-gray-500">Government Engineering College Rajkot (GTU)</div>
+                                    <div className="text-xs sm:text-sm text-gray-500">Government Engineering College Rajkot (GTU)</div>
                                     <div className="mt-2 text-blue-400 font-mono text-sm">CGPA: 7.66</div>
                                 </div>
                             </div>
 
-                            <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                                <div className="flex items-center justify-center w-5 h-5 rounded-full border-4 border-black bg-blue-500 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 absolute left-2.5 md:left-1/2 -translate-x-1/2 z-10"></div>
-                                <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2.5rem)] ml-[3rem] md:ml-0 p-4 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition-colors">
+                            <div className="relative flex items-start group is-active pl-10">
+                                <div className="flex items-center justify-center w-5 h-5 rounded-full border-4 border-black bg-blue-500 shadow shrink-0 absolute left-2.5 top-4 -translate-x-1/2 z-10"></div>
+                                <div className="w-full p-4 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition-colors">
                                     <div className="text-blue-400 font-bold text-sm mb-1">2020 - 2023</div>
-                                    <h4 className="text-lg font-bold text-white">Diploma Engineering</h4>
+                                    <h4 className="text-base sm:text-lg font-bold text-white">Diploma Engineering</h4>
                                     <div className="text-sm text-gray-400 mb-2">Computer Engineering</div>
-                                    <div className="text-sm text-gray-500">A.V. Parekh Technical Institute Rajkot (GTU)</div>
+                                    <div className="text-xs sm:text-sm text-gray-500">A.V. Parekh Technical Institute Rajkot (GTU)</div>
                                     <div className="mt-2 text-purple-400 font-mono text-sm">CGPA: 7.98</div>
                                 </div>
                             </div>
@@ -63,15 +63,15 @@ export default function About() {
                         </div>
                     </div>
 
-                    <div className="space-y-8">
+                    <div className="space-y-6 sm:space-y-8">
                         {/* Strengths */}
-                        <div className="glass-panel p-8">
-                            <h3 className="text-2xl font-bold mb-6 flex items-center gap-3 text-blue-400">
-                                <Brain className="w-6 h-6" /> Core Strengths
+                        <div className="glass-panel p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 flex items-center gap-3 text-blue-400">
+                                <Brain className="w-5 h-5 sm:w-6 sm:h-6" /> Core Strengths
                             </h3>
-                            <div className="flex flex-wrap gap-3">
+                            <div className="flex flex-wrap gap-2 sm:gap-3">
                                 {strengths.map((s, i) => (
-                                    <span key={i} className="px-4 py-2 rounded-full border border-blue-500/30 bg-blue-500/10 text-sm font-medium hover:bg-blue-500/20 transition-colors">
+                                    <span key={i} className="px-3 sm:px-4 py-2 rounded-full border border-blue-500/30 bg-blue-500/10 text-xs sm:text-sm font-medium hover:bg-blue-500/20 transition-colors">
                                         {s}
                                     </span>
                                 ))}
@@ -79,13 +79,13 @@ export default function About() {
                         </div>
 
                         {/* Languages */}
-                        <div className="glass-panel p-8">
-                            <h3 className="text-2xl font-bold mb-6 flex items-center gap-3 text-purple-400">
-                                <Languages className="w-6 h-6" /> Languages
+                        <div className="glass-panel p-6 sm:p-8">
+                            <h3 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 flex items-center gap-3 text-purple-400">
+                                <Languages className="w-5 h-5 sm:w-6 sm:h-6" /> Languages
                             </h3>
-                            <div className="flex flex-wrap gap-3">
+                            <div className="flex flex-wrap gap-2 sm:gap-3">
                                 {languages.map((l, i) => (
-                                    <span key={i} className="px-4 py-2 rounded-full border border-purple-500/30 bg-purple-500/10 text-sm font-medium hover:bg-purple-500/20 transition-colors">
+                                    <span key={i} className="px-3 sm:px-4 py-2 rounded-full border border-purple-500/30 bg-purple-500/10 text-xs sm:text-sm font-medium hover:bg-purple-500/20 transition-colors">
                                         {l}
                                     </span>
                                 ))}
@@ -93,10 +93,10 @@ export default function About() {
                         </div>
 
                         {/* Objective */}
-                        <div className="glass-panel p-8 relative overflow-hidden group">
+                        <div className="glass-panel p-6 sm:p-8 relative overflow-hidden group">
                             <div className="absolute inset-0 bg-gradient-to-br from-purple-600/20 to-blue-600/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                            <h3 className="text-xl font-bold mb-4 text-white">Career Objective</h3>
-                            <p className="text-gray-400 italic leading-relaxed relative z-10">
+                            <h3 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-white">Career Objective</h3>
+                            <p className="text-gray-400 italic leading-relaxed relative z-10 text-sm sm:text-base">
                                 "Seeking an entry-level opportunity to apply technical skills, problem-solving abilities, and innovative thinking to build intelligent software solutions."
                             </p>
                         </div>
