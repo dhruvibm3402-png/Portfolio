@@ -56,34 +56,7 @@ export const projects: Project[] = [
         liveUrl: "#",
         imageUrl: "/images/business-web.avif",
     },
-    {
-        id: 4,
-        title: "AI Chatbot",
-        description: "An intelligent generative AI chatbot built to assist users with real-time conversations.",
-        features: [
-            "NLP Processing",
-            "Context Awareness",
-            "Seamless Integration"
-        ],
-        technologies: ["Python", "Transformers", "React.js"],
-        githubUrl: "#",
-        liveUrl: "#",
-        imageUrl: "/images/chatbot.avif",
-    },
-    {
-        id: 5,
-        title: "AI Billing Automation",
-        description: "Automated invoice reading and digital transaction management for billing operations.",
-        features: [
-            "OCR Integration",
-            "Automated Parsing",
-            "Data Export"
-        ],
-        technologies: ["Python", "Computer Vision", "Django"],
-        githubUrl: "#",
-        liveUrl: "#",
-        imageUrl: "/images/billing.avif",
-    },
+
     {
         id: 6,
         title: "Modern Real Estate Platform",
