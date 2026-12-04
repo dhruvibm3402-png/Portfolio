@@ -7,7 +7,6 @@ export default function Hero() {
     const titles = [
         "Artificial Intelligence Engineer",
         "Machine Learning Developer",
-        "Computer Vision Developer",
         "Full Stack Developer"
     ];
     const [titleIndex, setTitleIndex] = useState(0);
